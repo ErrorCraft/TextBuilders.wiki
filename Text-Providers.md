@@ -33,7 +33,7 @@ Provides a string from the given builder.
 ## Properties
 **`builder`:** A resource location. Specifies the text builder to get the text from.
 
-### Example
+## Example
 ```json
 {
     "type": "minecraft:builder",
