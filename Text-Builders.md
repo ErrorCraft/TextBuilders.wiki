@@ -10,8 +10,8 @@ Appends a literal piece of text.
 ## Example
 ```json
 {
-	"type": "minecraft:literal",
-	"literal": "hello"
+    "type": "minecraft:literal",
+    "literal": "hello"
 }
 ```
 
@@ -25,9 +25,9 @@ Appends a score from a scoreboard.
 ## Example
 ```json
 {
-	"type": "minecraft:score",
-	"target": "this",
-	"score": "Example"
+    "type": "minecraft:score",
+    "target": "this",
+    "score": "Example"
 }
 ```
 
@@ -41,11 +41,11 @@ Appends a given text builder multiple times.
 ## Example
 ```json
 {
-	"type": "minecraft:repetition",
-	"count": 5,
-	"string": {
-		"type": "minecraft:literal",
-		"literal": "A"
-	}
+    "type": "minecraft:repetition",
+    "count": 5,
+    "string": {
+        "type": "minecraft:literal",
+        "literal": "A"
+    }
 }
 ```
